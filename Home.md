@@ -1,4 +1,4 @@
-# Welcome to the ESKD-kicad-environment wiki!
+Welcome to the ESKD-kicad-environment wiki!
 
 ## Some helpful notes
 
